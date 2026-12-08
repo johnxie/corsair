@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T14:25:53.988Z",
-  "corsairVersion": "0.2.64",
+  "generatedAt": "2026-12-08T07:21:57.737Z",
+  "corsairVersion": "0.2.69",
   "catalogVersion": 2,
   "plugins": [
     {
@@ -5117,7 +5117,7 @@
       "defaultAuthType": "api_key",
       "counts": {
         "api": 1250,
-        "webhooks": 100,
+        "webhooks": 103,
         "db": 11
       },
       "docsUrl": "https://docs.github.com/en/rest"
@@ -172980,6 +172980,12 @@
     {
       "pluginId": "github",
       "kind": "webhook",
+      "shortPath": "pullRequest.assigned",
+      "haystack": "pullrequest.assigned github.webhooks.pullrequest.assigned a pull request was assigned"
+    },
+    {
+      "pluginId": "github",
+      "kind": "webhook",
       "shortPath": "pullRequest.closed",
       "haystack": "pullrequest.closed github.webhooks.pullrequest.closed a pull request was closed or merged"
     },
@@ -172988,6 +172994,12 @@
       "kind": "webhook",
       "shortPath": "pullRequest.convertedToDraft",
       "haystack": "pullrequest.convertedtodraft github.webhooks.pullrequest.convertedtodraft a pull request was converted to a draft"
+    },
+    {
+      "pluginId": "github",
+      "kind": "webhook",
+      "shortPath": "pullRequest.edited",
+      "haystack": "pullrequest.edited github.webhooks.pullrequest.edited a pull request title or body was edited"
     },
     {
       "pluginId": "github",
@@ -173024,6 +173036,12 @@
       "kind": "webhook",
       "shortPath": "pullRequest.synchronize",
       "haystack": "pullrequest.synchronize github.webhooks.pullrequest.synchronize new commits were pushed to a pull request"
+    },
+    {
+      "pluginId": "github",
+      "kind": "webhook",
+      "shortPath": "pullRequest.unassigned",
+      "haystack": "pullrequest.unassigned github.webhooks.pullrequest.unassigned a pull request was unassigned"
     },
     {
       "pluginId": "github",
